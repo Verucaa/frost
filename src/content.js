@@ -1,0 +1,57 @@
+export const content = {
+  brand: 'Frostworks Inc.',
+  brandMark: 'FROSTWORKS INC.',
+  manifesto: {
+    title: '////// MANIFESTO',
+    text: 'We build the next generation of consumer brands at the intersection of Community, AI, and crypto.',
+  },
+  scrollPrompt: 'Scroll down to discover.',
+  clickHint: 'Click to explore',
+  copyright: '// Copyright © 2026',
+  rights: 'Frostworks, Inc. All Rights Reserved.',
+  follow: '/// Follow Us',
+  social: [
+    { name: 'X', link: 'https://x.com/' },
+    { name: 'LI', link: 'https://www.linkedin.com/' },
+    { name: 'MD', link: 'https://medium.com/' },
+  ],
+  projects: [
+    {
+      hash: 'polar-labs',
+      index: 'PORTFOLIO_CO_01',
+      title: 'Polar Labs',
+      date: '01/02/2020',
+      accent: '#7fd8ff',
+      tint: '#a9d8ff',
+      summary: [
+        'Polar Labs is a character-driven entertainment studio built around a collection of hand-drawn arctic animals and the community that grew up with them. What started as a small experiment in digital collectibles became a full-blown consumer brand with toys, apparel, games, and a publishing arm.',
+        'We believe intellectual property and the communities around it should be born onchain. Since the studio joined Frostworks, Polar Labs has used its onchain origins to build a new model for consumer brands — one that turns an audience of customers into a network of participants who share in the upside of the stories they love.',
+      ],
+      socialTitle: '/// Discover',
+      social: [
+        { name: 'X', link: 'https://x.com/' },
+        { name: 'IG', link: 'https://www.instagram.com/' },
+        { name: 'LI', link: 'https://www.linkedin.com/' },
+        { name: 'TK', link: 'https://www.tiktok.com/' },
+      ],
+      linkTitle: '/// Visit',
+      links: [{ name: 'website', link: 'https://example.com/' }],
+    },
+    {
+      hash: 'nimbus-ip',
+      index: 'PORTFOLIO_CO_02',
+      title: 'Nimbus IP',
+      date: '06/01/2023',
+      accent: '#c3b4ff',
+      tint: '#d2c6ff',
+      summary: [
+        'Nimbus is a licensing layer for onchain intellectual property. It gives creators a simple way to open their collections up for commercial use, and gives brands a curated pool of characters and artwork they can license with clarity and confidence.',
+        'Holders submit their assets, brands browse the catalogue, and every deal is settled transparently onchain. For collections, Nimbus opens new revenue and distribution without giving up ownership. For brands, it is a fast path to distinctive IP that already carries a community with it.',
+      ],
+      socialTitle: '/// Discover',
+      social: [{ name: 'X', link: 'https://x.com/' }],
+      linkTitle: '/// Visit',
+      links: [{ name: 'website', link: 'https://example.com/' }],
+    },
+  ],
+};
